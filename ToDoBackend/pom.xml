@@ -22,6 +22,16 @@
 		<java.version>17</java.version>
 	</properties>
 
+    <dependencyManagement>
+        <dependencies>
+<dependency>
+    <groupId>org.apache.tomcat.embed</groupId>
+    <artifactId>tomcat-embed-core</artifactId>
+    <version>11.0.25</version>
+</dependency>
+        </dependencies>
+    </dependencyManagement>
+
 	<dependencies>
 
 		<dependency>
