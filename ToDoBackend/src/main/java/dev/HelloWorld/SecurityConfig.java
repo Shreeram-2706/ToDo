@@ -28,7 +28,7 @@ public class SecurityConfig {
             HttpSecurity http, JwtFilter jwtFilter) throws Exception {
 
         http
-                .csrf(csrf -> csrf.disable())
+.csrf(csrf -> csrf.csrfTokenRepository(org.springframework.security.web.csrf.CookieCsrfTokenRepository.withHttpOnlyFalse()))
                 .cors(cors -> cors.configurationSource(
                         corsConfigurationSource()))
                 .sessionManagement(session -> session
